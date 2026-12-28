@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "system": "US/ASME",
+  "name": "美国机械工程师学会",
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "code": "ASME Y14.5-2018 (R2024)",
+      "title": "尺寸与公差，2024 年重确认",
+      "status": "题录参考",
+      "official": "https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing"
+    }
+  ]
+}

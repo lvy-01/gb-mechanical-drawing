@@ -1,0 +1,93 @@
+{
+  "GB/T 14689-2008": {
+    "note": "企业网站公开的出版物扫描件，保留出版水印。仅作辅助查阅，请以获授权正式文本为准。",
+    "pages": 9,
+    "provider": "桂林广陆数字测控有限公司公网技术资料",
+    "sha256": "3d754b8c5af0f44d40d7bfc6245d38bca564300e81896909d22639cde0e163e5",
+    "url": "https://www.guanglu.com.cn/data/article/1387346133313036941.pdf"
+  },
+  "GB/T 14690-1993": {
+    "note": "汇编或扫描件，起始为正文或前言，未附独立封面。",
+    "pages": 2,
+    "provider": "深圳大学公开附件",
+    "sha256": "319ee91cfa0b595de8900a908c925ecb28dd639d78eb5e7a6df9396c94daa474",
+    "url": "https://it.szu.edu.cn/__local/4/B8/E1/8CFB15C46DAB5C768983F948F7D_A24843EA_11D38.pdf"
+  },
+  "GB/T 14691-1993": {
+    "note": "汇编或扫描件，起始为正文或前言，未附独立封面。",
+    "pages": 13,
+    "provider": "深圳大学公开附件",
+    "sha256": "85522d7b3883026ffe5ebfedfeefbb839e1f773857e49f191b0563b77acb3650",
+    "url": "https://it.szu.edu.cn/__local/4/63/42/A1FC717576315796BA45B6A3D74_C85C11E0_AFC46.pdf"
+  },
+  "GB/T 1800.1-2020": {
+    "landing": "https://jxxy.sdut.edu.cn/2023/0608/c11202a488198/page.htm",
+    "note": "高校公开教学附件，核对版本和正文范围。",
+    "pages": 36,
+    "provider": "山东理工大学机械工程学院 资料分享/国际-国家标准",
+    "sha256": "bde7b321758bbb978597207973854f69caf15d04b9f9a75836d450e0f46da09b",
+    "url": "https://jxxy.sdut.edu.cn/_upload/article/files/a4/40/76326b5d42328384f2242e5c9ac9/87a6281f-0278-4a39-a746-5af3238d2afe.pdf"
+  },
+  "GB/T 1800.2-2020": {
+    "landing": "https://jxxy.sdut.edu.cn/2023/0608/c11202a488199/page.htm",
+    "note": "高校公开教学附件，核对版本和正文范围。",
+    "pages": 56,
+    "provider": "山东理工大学机械工程学院 资料分享/国际-国家标准",
+    "sha256": "df41add6eeb7e67233948a5b965484626023593f5afa82697b780a85371bb8f5",
+    "url": "https://jxxy.sdut.edu.cn/_upload/article/files/26/17/06ab39de419d854e8b52cb1c29b8/4ac55aa2-307d-46de-8f5c-06562a674c9f.pdf"
+  },
+  "GB/T 1804-2000": {
+    "note": "汇编或扫描件，起始为正文或前言，未附独立封面。",
+    "pages": 7,
+    "provider": "广东岭南职业技术学院公开课程附件",
+    "sha256": "9ca382f10a200d4946f8b5083a7c3c6003570ee93b5dfa67112fe94c8877bc69",
+    "url": "https://exp.lnc.edu.cn/suite/portal/blob?key=42873579"
+  },
+  "GB/T 4208-2017": {
+    "note": "2017 基本版，未合并第 1 号修改单，需另核修改内容。",
+    "pages": 36,
+    "provider": "陕西省市场监督管理局",
+    "sha256": "951c19f5b6b0076de970a433fa79f03da683aea1854f1d78aad0482d21f0ea87",
+    "url": "https://snamr.shaanxi.gov.cn/sy/ztzl/sbgxhxfpyjhx/bzcx/gjbz/202409/P020250320613606362189.pdf"
+  },
+  "GB/T 4457.4-2002": {
+    "landing": "https://exp.lnc.edu.cn/suite/solver/classView.do?feature=blockItem&action=browse&blockKey=33816533&siteKey=24056976&key=33816536",
+    "note": "高校公开教学附件，核对版本和正文范围。",
+    "pages": 16,
+    "provider": "广东岭南职业技术学院公开课程资源",
+    "sha256": "e17cde028efc6645c2505fab1496633566b4265a28df1681c7a5f170a7bf34cc",
+    "url": "https://exp.lnc.edu.cn/suite/portal/res?key=32856321&fileExtName=undefined"
+  },
+  "GB/T 4458.1-2002": {
+    "landing": "https://exp.lnc.edu.cn/suite/solver/classView.do?feature=blockItem&action=browse&blockKey=33816533&siteKey=24056976&key=33816537",
+    "note": "高校公开教学附件，核对版本和正文范围。",
+    "pages": 15,
+    "provider": "广东岭南职业技术学院公开课程资源",
+    "sha256": "ca61bf9ea593f41098cb5be17f58b460132b63d291eb756ce828d47ba427f0be",
+    "url": "https://exp.lnc.edu.cn/suite/portal/res?key=32856325&fileExtName=undefined"
+  },
+  "GB/T 4458.4-2003": {
+    "landing": "https://exp.lnc.edu.cn/suite/solver/classView.do?feature=blockItem&action=browse&blockKey=33816533&siteKey=24056976&key=33816539",
+    "note": "汇编或扫描件，起始为正文或前言，未附独立封面。",
+    "pages": 14,
+    "provider": "广东岭南职业技术学院公开课程资源",
+    "sha256": "239713e27f1760831710bd27799991d408368c5f686826133268d1b20a1fde65",
+    "url": "https://exp.lnc.edu.cn/suite/portal/res?key=32856333&fileExtName=undefined"
+  },
+  "GB/T 4458.5-2003": {
+    "landing": "https://exp.lnc.edu.cn/suite/solver/classView.do?feature=blockItem&action=browse&blockKey=33816533&siteKey=24056976&key=33816540",
+    "note": "高校公开教学附件，核对版本和正文范围。",
+    "pages": 9,
+    "provider": "广东岭南职业技术学院公开课程资源",
+    "sha256": "57f3089db1836ef30de36b3d840e67f276cc0ff1e2cf8298accdfa1039e88fe0",
+    "url": "https://exp.lnc.edu.cn/suite/portal/res?key=32856335&fileExtName=undefined"
+  },
+  "GB/T 4458.6-2002": {
+    "landing": "https://exp.lnc.edu.cn/suite/solver/classView.do?feature=blockItem&action=browse&blockKey=33816533&siteKey=24056976&key=33816541",
+    "note": "高校公开教学附件，核对版本和正文范围。",
+    "pages": 20,
+    "provider": "广东岭南职业技术学院公开课程资源",
+    "sha256": "b72ed6bf31f7ed76dac480388d28ad429bf43a2194833ad11ab09fd904d415c5",
+    "url": "https://exp.lnc.edu.cn/suite/portal/res?key=32856337&fileExtName=undefined"
+  }
+}

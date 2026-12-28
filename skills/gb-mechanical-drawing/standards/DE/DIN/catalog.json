@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "system": "DE/DIN",
+  "name": "德国标准化学会",
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "code": "DIN EN ISO 128-2:2023-06",
+      "title": "技术产品文件图线规则，德国采用版",
+      "status": "题录参考",
+      "official": "https://www.dinmedia.de/de/norm/din-en-iso-128-2/361281642"
+    }
+  ]
+}

@@ -12,3 +12,12 @@
 *.env
 *.dwg
 !skills/gb-mechanical-drawing/assets/图框模板.dwg
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+
+# Locally acquired reference copies stay off public remotes.
+/skills/*/standards/**/local/

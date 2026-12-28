@@ -1,65 +1,71 @@
 ﻿[CmdletBinding()]
-param([string]$CoreConsole)
-
+param([string]$CoreConsole, [switch]$Portable, [switch]$FullPackage)
 $ErrorActionPreference = 'Stop'
 $skill = Split-Path -Parent $PSScriptRoot
-$checks = @(
-    'assets/图框模板.dwg'
-    'assets/散热器排版参考.png'
-    'references/制图与验收.md'
-    'SKILL.md'
-)
-foreach ($item in $checks) {
-    if (!(Test-Path -LiteralPath (Join-Path $skill $item) -PathType Leaf)) {
-        throw "缺少资源 $item"
+$index = Get-Content -LiteralPath (Join-Path $skill 'resources.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+if (!$FullPackage -and !(Test-Path -LiteralPath (Join-Path $skill 'assets'))) { $Portable = $true }
+$items = @($index.core)
+if (!$Portable) { $items += @($index.personal.PSObject.Properties.Name) }
+foreach ($relative in $items) {
+    if ([IO.Path]::IsPathRooted($relative) -or $relative -match '(^|[\\/])\.\.([\\/]|$)') {
+        throw "资源路径超出包目录 $relative"
+    }
+    if ($relative -match '(^|/)local(/|$)' -or $relative.Contains('\') -or ($Portable -and $relative.StartsWith('assets/'))) {
+        throw "不能分发此路径 $relative"
+    }
+    $file = Join-Path $skill $relative
+    if (!(Test-Path -LiteralPath $file -PathType Leaf)) { throw "缺少资源 $relative" }
+    $item = Get-Item -LiteralPath $file -Force
+    if (!$item.Length -or ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+        throw "资源为空或为链接 $relative"
+    }
+    $parent = $item.Directory
+    while ($parent -and $parent.FullName -ne $skill) {
+        if ($parent.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "资源目录含链接 $relative" }
+        $parent = $parent.Parent
+    }
+    $known = $index.personal.PSObject.Properties[$relative]
+    if ($known -and (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash -ne $known.Value) {
+        throw "个人资源 SHA256 不符 $relative"
     }
 }
-$frame = Join-Path $skill 'assets/图框模板.dwg'
-if ((Get-FileHash -LiteralPath $frame -Algorithm SHA256).Hash -ne '402CBF0B8C1A9EF9E5895A9E938BB8CD72E4E9A256079B5507C2017B9D560C70') {
-    throw '随包图框与基准文件不同，请核实来源。'
-}
-Write-Output '图框 SHA256 与基准一致，样图和规则文件齐全。'
-
-$fontKeys = @(
-    'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts'
-    'HKCU:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts'
-)
-$registered = foreach ($key in $fontKeys) {
-    if (Test-Path -LiteralPath $key) {
-        (Get-ItemProperty -LiteralPath $key).PSObject.Properties |
-            Where-Object { $_.Name -match 'HYSWLongFangSong|汉仪长仿宋体' }
+Write-Output "已检查技能资源 $($items.Count) 项。"
+if (!$Portable) { Write-Output '个人图框和样图 SHA256 一致。' }
+if (!$Portable -and $env:OS -eq 'Windows_NT') {
+    $keys = @('HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts',
+              'HKCU:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts')
+    $fontFiles = foreach ($key in $keys) {
+        if (!(Test-Path -LiteralPath $key)) { continue }
+        foreach ($entry in (Get-ItemProperty -LiteralPath $key).PSObject.Properties) {
+            if ($entry.Name -notmatch 'HYSWLongFangSong|汉仪长仿宋体') { continue }
+            $fontName = [Environment]::ExpandEnvironmentVariables([string]$entry.Value)
+            if ([IO.Path]::IsPathRooted($fontName)) {
+                $fontName
+            } else {
+                Join-Path "$env:WINDIR\Fonts" $fontName
+                Join-Path "$env:LOCALAPPDATA\Microsoft\Windows\Fonts" $fontName
+            }
+        }
     }
-}
-$fonts = foreach ($entry in $registered) {
-    $file = [Environment]::ExpandEnvironmentVariables([string]$entry.Value)
-    if ([IO.Path]::IsPathRooted($file)) {
-        $file
-    } else {
-        Join-Path "$env:WINDIR\Fonts" $file
-        Join-Path "$env:LOCALAPPDATA\Microsoft\Windows\Fonts" $file
-    }
-}
-$fonts = @($fonts | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Sort-Object -Unique)
-if ($fonts.Count -eq 0) {
-    Write-Warning '未找到已注册的汉仪长仿宋体，请在目标设备安装后重启 CAD 并核实实际字体。'
-} else {
-    foreach ($font in $fonts) {
-        Write-Output "长仿宋 $([IO.Path]::GetFileName($font))"
+    $found = @($fontFiles | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Sort-Object -Unique)
+    if (!$found.Count) { Write-Warning '未发现已注册的汉仪长仿宋体，个人版定稿前需核实实际字体。' }
+    foreach ($font in $found) {
+        Write-Output "长仿宋候选 $font"
         if ((Get-FileHash -LiteralPath $font).Hash -ne '2906A5F79B73256E0CC947860C3293A03878B25B7CDE3CFB1D40472EC7112A70') {
-            Write-Warning '字体版本与样图有差异，请复核字符宽度和打印效果。'
+            Write-Warning '字体版本与样图不同，请复核字符宽度和打印效果。'
         }
     }
 }
-
 if ($CoreConsole) {
     if (!(Test-Path -LiteralPath $CoreConsole -PathType Leaf)) { throw '请核对 -CoreConsole 路径。' }
     Write-Output "指定的 AutoCAD 控制台 $CoreConsole"
-} else {
+} elseif ($env:OS -eq 'Windows_NT') {
     $installs = @(Get-ChildItem -Path "$env:ProgramFiles\Autodesk\AutoCAD *\accoreconsole.exe" -File -ErrorAction SilentlyContinue)
-    if ($installs.Count) {
-        $installs | ForEach-Object { Write-Output "检测到 $($_.FullName)" }
-    } else {
-        Write-Warning '默认位置未检测到 AutoCAD Core Console，请核实其他安装路径或可用的 DWG 引擎。'
-    }
+    if (!$installs.Count) { Write-Warning '默认位置未发现 AutoCAD 控制台。仅原生 DWG 流程需要兼容引擎。' }
+    $installs | ForEach-Object { Write-Output "AutoCAD 控制台 $($_.FullName)" }
 }
-Write-Output '以上为文件及环境检查。出图时另行验证引擎启动、DWG 重开和原生预览。'
+foreach ($command in @('FreeCADCmd', 'blender', 'kicad-cli', 'openscad', 'librecad', 'qcad', 'qelectrotech')) {
+    $app = Get-Command -Name $command -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($app) { Write-Output "$command  $($app.Source)" }
+}
+Write-Output '仅检查文件和工具位置。可另运行 python scripts/check.py --json 查看跨平台工具和可选依赖。'

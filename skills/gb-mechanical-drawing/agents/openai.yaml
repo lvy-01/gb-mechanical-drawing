@@ -1,4 +1,4 @@
 interface:
-  display_name: "国标机械加工图"
-  short_description: "按个人图框和长仿宋样式制作第一角机械加工图，先预览再交付可编辑 DWG"
-  default_prompt: "使用 $gb-mechanical-drawing 根据本次零件资料生成单张国标加工图 PNG，等我确认后再输出 DWG。"
+  display_name: "国标机械与电气制图"
+  short_description: "离线查国标、制作机械与电气图，检查模型、DXF 原生尺寸和 KiCad 网表"
+  default_prompt: "使用 $gb-mechanical-drawing 按本次图纸类型核对适用国标，运行可用的辅助检查，列出证据、修改建议和人工复核项。"

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "system": "CN/GB",
+  "kind": "electrical",
+  "title": {"number": "E-001", "name": "控制接线示例", "revision": "A"},
+  "sheet": {
+    "size": "A4", "width_mm": 210, "height_mm": 297, "binding": false,
+    "margins_mm": {"left": 10, "top": 10, "right": 10, "bottom": 10}
+  },
+  "han_height_mm": 3.5,
+  "pages": [{"id": "01", "total": 2, "revision": "A"}, {"id": "02", "total": 2, "revision": "A"}],
+  "devices": [
+    {"id": "-X1", "terminals": ["01", "02", "03"], "pages": ["01", "02"]},
+    {"id": "-K1", "terminals": ["A1", "A2", "13", "14"], "pages": ["01", "02"]},
+    {"id": "-X2", "terminals": ["01", "02"], "pages": ["02"]}
+  ],
+  "wires": [
+    {"id": "W001", "from": ["-X1", "01"], "to": ["-K1", "A1"], "net": "CTRL_SUPPLY"},
+    {"id": "W002", "from": ["-X1", "02"], "to": ["-K1", "A2"], "net": "CTRL_RETURN"},
+    {"id": "W003", "from": ["-X1", "03"], "to": ["-K1", "13"], "net": "SIGNAL_IN"},
+    {"id": "W004", "from": ["-K1", "14"], "to": ["-X2", "01"], "net": "SIGNAL_OUT"}
+  ],
+  "ports": [
+    {"id": "P1", "page": "01", "net": "SIGNAL_IN", "peer": "P2"},
+    {"id": "P2", "page": "02", "net": "SIGNAL_IN", "peer": "P1"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "system": "INT/IEC",
+  "name": "国际电工委员会",
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "code": "IEC 61082-1:2014",
+      "title": "电气技术文件编制规则",
+      "status": "题录参考",
+      "official": "https://webstore.iec.ch/en/publication/4469"
+    },
+    {
+      "code": "IEC 81346-1:2022",
+      "title": "系统结构与参照代号的基本规则",
+      "status": "题录参考",
+      "official": "https://webstore.iec.ch/en/publication/64021"
+    },
+    {
+      "code": "IEC 81346-2:2026",
+      "title": "对象分类与分类码",
+      "status": "题录参考",
+      "official": "https://webstore.iec.ch/en/publication/75830"
+    },
+    {
+      "code": "IEC 60445:2021+AMD1:2026",
+      "title": "设备端子、导体终端与导体标识，含修订",
+      "status": "题录参考",
+      "official": "https://webstore.iec.ch/en/publication/111816"
+    }
+  ]
+}

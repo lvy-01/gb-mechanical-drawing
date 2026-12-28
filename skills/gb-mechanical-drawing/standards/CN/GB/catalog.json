@@ -1,0 +1,984 @@
+{
+  "schema": 1,
+  "system": "CN/GB",
+  "name": "中国国家标准",
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "code": "GB/T 10609.1-2008",
+      "title": "技术制图 标题栏",
+      "status": "现行",
+      "issued": "2008-06-26",
+      "effective": "2009-01-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0F8577CB9AB82D5819048A87920CABAB",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=lgOCPlGYRAQ%3D&mode=p",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 10609.2-2009",
+      "title": "技术制图 明细栏",
+      "status": "现行",
+      "issued": "2009-11-30",
+      "effective": "2010-09-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9CEFF0911E541E55BCBCAFD161583376",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=71F772D7D331D3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 1182-2018",
+      "title": "产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注",
+      "status": "现行",
+      "issued": "2018-09-17",
+      "effective": "2019-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C87A687A21B36E2F2D3A09BDF03DCA01",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=7643B2F25130267CE05397BE0A0AAF6A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 1184-1996",
+      "title": "形状和位置公差 未注公差值",
+      "status": "现行",
+      "issued": "1996-12-18",
+      "effective": "1997-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3BB9267B84AF0E621CCF04C5A055280D",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D79A9FD3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 12212-2012",
+      "title": "技术制图 焊缝符号的尺寸、比例及简化表示法",
+      "status": "现行",
+      "issued": "2012-05-11",
+      "effective": "2012-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71C4EBA540F5CD6DFDFD6D6D98DB29B0",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7F252D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 131-2006",
+      "title": "产品几何技术规范（GPS） 技术产品文件中表面结构的表示法",
+      "status": "现行",
+      "issued": "2006-07-19",
+      "effective": "2007-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E83E2264601B94071763C2D0537B927A",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7C281D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 14665-2012",
+      "title": "机械工程 CAD制图规则",
+      "status": "现行",
+      "issued": "2012-05-11",
+      "effective": "2012-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=70754D508B84180E47F16754F19E13CE",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E139D3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 14689-2008",
+      "title": "技术制图 图纸幅面和格式",
+      "status": "现行",
+      "issued": "2008-06-26",
+      "effective": "2009-01-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6C3BD0FCD8FFFE7CEC6404FB0180EA96",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7787CD3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 14690-1993",
+      "title": "技术制图 比例",
+      "status": "现行",
+      "issued": "1993-11-09",
+      "effective": "1994-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C111329A862219BCCCAAF32E14FF4CD0",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=71F772D7889FD3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 14691-1993",
+      "title": "技术制图 字体",
+      "status": "现行",
+      "issued": "1993-11-09",
+      "effective": "1994-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=44F8A8E5B9D37004AB8445B42992B1BC",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D788A0D3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 14692-2008",
+      "title": "技术制图 投影法",
+      "status": "现行",
+      "issued": "2008-06-26",
+      "effective": "2009-01-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1072044E4F129FBC0423C354C2D6FE51",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D774EED3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 15756-2008",
+      "title": "普通螺纹 极限尺寸",
+      "status": "现行",
+      "issued": "2008-07-30",
+      "effective": "2009-02-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1F4966A89595E56DFDCDD3FE1B0A8E22",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=vX1vh1nzYfs%3D&mode=p",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 16675.1-2012",
+      "title": "技术制图 简化表示法 第1部分：图样画法",
+      "status": "现行",
+      "issued": "2012-05-11",
+      "effective": "2012-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=518C27563B4CB6F2AD7F962A42768242",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E333D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 16675.2-2012",
+      "title": "技术制图 简化表示法 第2部分：尺寸注法",
+      "status": "现行",
+      "issued": "2012-05-11",
+      "effective": "2012-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B417261FEA72D7DFA7511F436BCC5344",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D802C7D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 16679.1-2024",
+      "title": "工业系统、装置与设备以及工业产品 信号代号 第1部分：基本规则",
+      "status": "现行",
+      "issued": "2024-08-23",
+      "effective": "2025-03-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AF89D7FD37E3144CC6BC55C1FAA981E4",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=208E903AB6F479F3E06397BE0A0AB2B9",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 16754-2021",
+      "title": "机械安全 急停功能 设计原则",
+      "status": "现行",
+      "issued": "2021-05-21",
+      "effective": "2021-12-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=80C009F07EB13D9FF8D1445BA5AA2F4D",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=C3386C490D038B79E05397BE0A0AC288",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 16855.1-2025",
+      "title": "机械安全 安全控制系统 第1部分：设计通则",
+      "status": "现行",
+      "issued": "2025-08-29",
+      "effective": "2025-08-29",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=03694A48B66980039E585967C7279C25",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=3DBA213286C30D16E06397BE0A0A8119",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 17450-1998",
+      "title": "技术制图 图线",
+      "status": "现行",
+      "issued": "1998-08-12",
+      "effective": "1999-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=ED5D794A6EFCD039618233C957C058DB",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=8oEh9JSHe4c%3D&mode=p",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 17451-1998",
+      "title": "技术制图 图样画法 视图",
+      "status": "现行",
+      "issued": "1998-08-12",
+      "effective": "1999-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=67A24B951CEF91989FE8DB3D95283155",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D78FA3D3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 17452-1998",
+      "title": "技术制图 图样画法 剖视图和断面图",
+      "status": "现行",
+      "issued": "1998-08-12",
+      "effective": "1999-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=06E5A0FCC09804941A558A9757815E14",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D78FA4D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 17453-2005",
+      "title": "技术制图 图样画法 剖面区域的表示法",
+      "status": "现行",
+      "issued": "2005-07-01",
+      "effective": "2005-12-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=53CBA855629E05F0ACF4FF2C67184521",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D77C21D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 17851-2022",
+      "title": "产品几何技术规范（GPS） 几何公差 基准和基准体系",
+      "status": "现行",
+      "issued": "2022-12-30",
+      "effective": "2023-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=973BAB43EA924E8FCBA2982B9DE5BCE4",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=F159DFC2A78A47EFE05397BE0A0AF334",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 1800.1-2020",
+      "title": "产品几何技术规范（GPS） 线性尺寸公差ISO代号体系 第1部分：公差、偏差和配合的基础",
+      "status": "现行",
+      "issued": "2020-04-28",
+      "effective": "2020-11-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B2EA3A6454B903DCF466A0CE16F2ED26",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=A47A713B760F14ABE05397BE0A0ABB25",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 1800.2-2020",
+      "title": "产品几何技术规范（GPS） 线性尺寸公差ISO代号体系 第2部分：标准公差带代号和孔、轴的极限偏差表",
+      "status": "现行",
+      "issued": "2020-04-28",
+      "effective": "2020-11-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8450464EA932756AE6C10593E68AA1AF",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=A47A713B760C14ABE05397BE0A0ABB25",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 1804-2000",
+      "title": "一般公差 未注公差的线性和角度尺寸的公差",
+      "status": "现行",
+      "issued": "2000-07-24",
+      "effective": "2000-12-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1BF8CFBC644315488F68433EEC2F9D58",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D783B2D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 18135-2008",
+      "title": "电气工程CAD制图规则",
+      "status": "现行",
+      "issued": "2008-06-18",
+      "effective": "2009-05-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=05619B0CC9507FA2DE4F001532B01630",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7FFDDD3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 18656-2025",
+      "title": "工业系统、装置与设备以及工业产品 系统内端子的标识",
+      "status": "现行",
+      "issued": "2025-10-31",
+      "effective": "2026-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CD022B7EBF1F01638A8729E28CCB0491",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=42BA7D06A3CDE936E06397BE0A0ACDC9",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 18686-2002",
+      "title": "技术制图 CAD系统用图线的表示",
+      "status": "现行",
+      "issued": "2002-03-10",
+      "effective": "2002-08-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F012C10942F9B58CEF1D4DB93D710BE3",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7BE73D3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 193-2003",
+      "title": "普通螺纹 直径与螺距系列",
+      "status": "现行",
+      "issued": "2003-05-22",
+      "effective": "2004-01-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2C17754B6D36AC9F46877E92221A3166",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D79C26D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 196-2025",
+      "title": "普通螺纹 基本尺寸",
+      "status": "现行",
+      "issued": "2025-03-28",
+      "effective": "2025-10-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7923264EF5B418EA786AAEACA4835708",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=31DA5F377C388F08E06397BE0A0A4CFB",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 197-2018",
+      "title": "普通螺纹 公差",
+      "status": "现行",
+      "issued": "2018-03-15",
+      "effective": "2018-10-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4B9C1010476FF8385A59AD3076EC3A68",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D826B6D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 20295-2014",
+      "title": "二进制逻辑元件和模拟元件符号的应用",
+      "status": "现行",
+      "issued": "2014-09-30",
+      "effective": "2015-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FBAACC441AABEF719B4FDE7AFE7FF86",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7ED94D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 30085-2013",
+      "title": "工业系统、装置和设备及工业产品 电缆和电线的标记",
+      "status": "现行",
+      "issued": "2013-12-17",
+      "effective": "2014-04-09",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9D2034BD971523D988A8D2346428D5DC",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E98BD3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 324-2008",
+      "title": "焊缝符号表示法",
+      "status": "现行",
+      "issued": "2008-06-26",
+      "effective": "2009-01-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=708B4123AC470E5A50E60EE89D898A92",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D77B8DD3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 3505-2009",
+      "title": "产品几何技术规范（GPS） 表面结构 轮廓法 术语、定义及表面结构参数",
+      "status": "现行",
+      "issued": "2009-03-16",
+      "effective": "2009-11-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3D3294FA33B6CD5330E49AB4466071A6",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=71F772D7CC95D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 39645-2020",
+      "title": "技术制图 几何公差符号的比例和尺寸",
+      "status": "现行",
+      "issued": "2020-12-14",
+      "effective": "2021-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=683FCF1C4A0C608E391CDD52C7614AC1",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=B691BB7786A0D126E05397BE0A0AF3B3",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4025-2010",
+      "title": "人机界面标志标识的基本和安全规则 指示器和操作器件的编码规则",
+      "status": "现行",
+      "issued": "2011-01-14",
+      "effective": "2011-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6A5E7689372E526790BB93A624D91090",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7DA22D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4026-2025",
+      "title": "人机界面标志标识的基本和安全规则 设备端子、导体终端和导体的标识",
+      "status": "现行",
+      "issued": "2025-08-01",
+      "effective": "2026-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0D709593C24D5619DB8F3170F52439A8",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=3B46A026CB8A469CE06397BE0A0AEEB8",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4208-2017",
+      "title": "外壳防护等级（IP代码）",
+      "status": "现行",
+      "issued": "2017-07-31",
+      "effective": "2018-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=09CCED55688D4116ED89659C1E7526F8",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D81560D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4249-2018",
+      "title": "产品几何技术规范（GPS） 基础 概念、原则和规则",
+      "status": "现行",
+      "issued": "2018-09-17",
+      "effective": "2019-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8D7C03CEEAEFD814F076237539C36BBE",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=7643B2F25128267CE05397BE0A0AAF6A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4457.2-2003",
+      "title": "技术制图 图样画法 指引线和基准线的基本规定",
+      "status": "现行",
+      "issued": "2003-04-29",
+      "effective": "2003-12-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0943567AA89FEB9CF3E4CA67497EAA78",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7C32DD3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 4457.4-2002",
+      "title": "机械制图 图样画法 图线",
+      "status": "现行",
+      "issued": "2002-09-13",
+      "effective": "2003-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5B789BF5B537CF6F89B5D743DA71D883",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D808DCD3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md"
+      ]
+    },
+    {
+      "code": "GB/T 4457.5-2013",
+      "title": "机械制图 剖面区域的表示法",
+      "status": "现行",
+      "issued": "2013-12-17",
+      "effective": "2014-10-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7E48457ABE06799AEBFB9E7C8651BF63",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7EB2BD3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4458.1-2002",
+      "title": "机械制图 图样画法 视图",
+      "status": "现行",
+      "issued": "2002-09-13",
+      "effective": "2003-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1B3AE836354647D640A592D775EDB683",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D79F7BD3A7E05397BE0A0AB82A",
+      "guides": [
+        "common.md",
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4458.2-2003",
+      "title": "机械制图 装配图中零、部件序号及其编排方法",
+      "status": "现行",
+      "issued": "2003-04-29",
+      "effective": "2003-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6A25994FA2F4188305AE8AB6DF632347",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7A184D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4458.3-2013",
+      "title": "机械制图 轴测图",
+      "status": "现行",
+      "issued": "2013-12-17",
+      "effective": "2014-10-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=52098A4E44A7F21B33FB11F2609052B4",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=52098A4E44A7F21B33FB11F2609052B4",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4458.4-2003",
+      "title": "机械制图 尺寸注法",
+      "status": "现行",
+      "issued": "2003-04-29",
+      "effective": "2003-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=08588A5F3FE19F16B9EE8D5D87E064D5",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7A185D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4458.5-2003",
+      "title": "机械制图 尺寸公差与配合注法",
+      "status": "现行",
+      "issued": "2003-04-29",
+      "effective": "2003-12-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B3D186FBD9E19A097724C5BB61AB2C4C",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7A186D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4458.6-2002",
+      "title": "机械制图 图样画法 剖视图和断面图",
+      "status": "现行",
+      "issued": "2002-09-13",
+      "effective": "2003-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=98FC4489987C8309C89CC2816AFFCE9C",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=1YungLBSMlY%3D&mode=p",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4459.1-1995",
+      "title": "机械制图 螺纹及螺纹紧固件表示法",
+      "status": "现行",
+      "issued": "1995-11-23",
+      "effective": "1996-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=026B5C6659F37FBE052E85E8C4C9D83E",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D76290D3A7E05397BE0A0AB82A",
+      "guides": [
+        "mechanical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.1-2018",
+      "title": "电气简图用图形符号 第1部分：一般要求",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AFB34DDA789F637546166983140B34C5",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82EB5D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.10-2022",
+      "title": "电气简图用图形符号 第10部分：电信：传输",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=591E67FA292CDE9B9F554E9D1629DE9A",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA90ACB2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.11-2022",
+      "title": "电气简图用图形符号 第11部分：建筑安装平面布置图",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CF672DA6DE990B8A0808524E9B9A4C24",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA9045B2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.12-2022",
+      "title": "电气简图用图形符号 第12部分：二进制逻辑元件",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2FDBA3F5317FE8E64F05DBAFEEEB5B9A",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA90A7B2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.13-2022",
+      "title": "电气简图用图形符号 第13部分：模拟元件",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5354E89D81C4185A14A66C06375B52E9",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA90ABB2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.2-2018",
+      "title": "电气简图用图形符号 第2部分: 符号要素、限定符号和其他常用符号",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=30174DF769B49D331AB0682057955D9C",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82E30D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.3-2018",
+      "title": "电气简图用图形符号 第3部分: 导体和连接件",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6F06A509CE0C66B30F0A21D1B6CEE3E0",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=Y3cgP9oe814%3D&mode=p",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.4-2018",
+      "title": "电气简图用图形符号 第4部分：基本无源元件",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E38CA9613E565447E234968EE2935B62",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82E22D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.5-2018",
+      "title": "电气简图用图形符号 第5部分：半导体管和电子管",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6BB89BE63573B54C21E0FD308E3C380B",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82E32D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.6-2022",
+      "title": "电气简图用图形符号 第6部分：电能的发生与转换",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=01195C7C62A31C6D9F84B2A6B106EA71",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA90AAB2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.7-2022",
+      "title": "电气简图用图形符号 第7部分：开关、控制和保护器件",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D0D8E532BD220616FADD0B9D3A4E1346",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA9044B2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.8-2022",
+      "title": "电气简图用图形符号 第8部分：测量仪表、灯和信号器件",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1F975F5C141FC380D4B7AB898180C91B",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA90A9B2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 4728.9-2022",
+      "title": "电气简图用图形符号 第9部分：电信：交换和外围设备",
+      "status": "现行",
+      "issued": "2022-10-14",
+      "effective": "2023-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=04EDFA74948423CEC226EB7FF08D1334",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=EB58F4DA90A8B2A2E05397BE0A0A7D33",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 5094.1-2018",
+      "title": "工业系统、装置与设备以及工业产品 结构原则与参照代号 第1部分：基本规则",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=AB6ACEC75BD8CA9152CC54412FB6F761",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82EB7D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 5094.1-2026",
+      "title": "工业系统、装置与设备以及工业产品 结构化原则与参照代号 第1部分：基本规则",
+      "status": "即将实施",
+      "issued": "2026-10-30",
+      "effective": "2027-05-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=839872258B91E19E0DBBCF61AE6AE275",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=jMHqy4%2F9XQA%3D&mode=p",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 5094.2-2018",
+      "title": "工业系统、装置与设备以及工业产品 结构原则与参照代号 第2部分：项目的分类与分类码",
+      "status": "现行",
+      "issued": "2018-07-13",
+      "effective": "2019-02-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=00788FB20CF181EC7290D07523E3478C",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82EB6D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 5226.1-2019",
+      "title": "机械电气安全 机械电气设备 第1部分:通用技术条件",
+      "status": "现行",
+      "issued": "2019-06-04",
+      "effective": "2020-01-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BEE78AD7B1CEAA7CD32A4747974489A4",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=8AA1F5D36E55A8DBE05397BE0A0AB19B",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 5226.34-2020",
+      "title": "机械电气安全 机械电气设备 第34部分：机床技术条件",
+      "status": "现行",
+      "issued": "2020-04-28",
+      "effective": "2020-11-01",
+      "adopted": false,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=75B536B3CECF3D9242A93480A7CFBFB6",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=A47A713B75FE14ABE05397BE0A0ABB25",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 5465.2-2023",
+      "title": "电气设备用图形符号 第2部分：图形符号",
+      "status": "现行",
+      "issued": "2023-12-28",
+      "effective": "2024-07-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1C118F51A7331958FDC761CD2CF25755",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=0DF2F72AE3C9403DE06397BE0A0A87C4",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 6988.1-2024",
+      "title": "电气技术用文件的编制 第1部分：规则",
+      "status": "现行",
+      "issued": "2024-09-29",
+      "effective": "2025-04-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3FE198A10F973D18CF8CA9893E1E7C9E",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=234D7936AB6AE194E06397BE0A0AA0A9",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 6988.5-2006",
+      "title": "电气技术用文件的编制 第5部分：索引",
+      "status": "现行",
+      "issued": "2006-07-13",
+      "effective": "2007-01-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B23DB93B963AAD5FD02608A1ACF9F969",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D782E7D3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 7159-1987",
+      "title": "电气技术中的文字符号制订通则",
+      "status": "废止",
+      "issued": null,
+      "effective": "1987-10-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=00207B96F623B9D64C49A4E369CF2AF0",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7BE3CD3A7E05397BE0A0AB82A",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 7251.1-2023",
+      "title": "低压成套开关设备和控制设备 第1部分：总则",
+      "status": "现行",
+      "issued": "2023-08-06",
+      "effective": "2024-03-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=DDC142C7F26B5CA1AB759DAA1855E0F2",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=027A6096AFF7643EE06397BE0A0A0867",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 7251.2-2023",
+      "title": "低压成套开关设备和控制设备 第2部分：成套电力开关和控制设备",
+      "status": "现行",
+      "issued": "2023-08-06",
+      "effective": "2024-03-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=93B59D18CAE8639321A3954D967AEA83",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=0307ECD436F206F1E06397BE0A0A2483",
+      "guides": [
+        "electrical.md"
+      ]
+    },
+    {
+      "code": "GB/T 9144-2025",
+      "title": "普通螺纹 优选系列",
+      "status": "现行",
+      "issued": "2025-05-30",
+      "effective": "2025-12-01",
+      "adopted": true,
+      "official": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5C224AA22FC1CC856BBC351B29CCC5C5",
+      "source": "https://std.samr.gov.cn/gb/search/gbDetailed?id=36DE96AA3F68CD71E06397BE0A0A23D9",
+      "guides": [
+        "mechanical.md"
+      ]
+    }
+  ]
+}

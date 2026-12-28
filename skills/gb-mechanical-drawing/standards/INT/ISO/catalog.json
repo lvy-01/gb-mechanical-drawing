@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "system": "INT/ISO",
+  "name": "国际标准化组织",
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "code": "ISO 5455:1979",
+      "title": "工程图比例与比例标识",
+      "status": "题录参考",
+      "official": "https://www.iso.org/standard/11500.html"
+    },
+    {
+      "code": "ISO 5456-2:1996",
+      "title": "正投影表示方法",
+      "status": "题录参考",
+      "official": "https://www.iso.org/standard/11502.html"
+    },
+    {
+      "code": "ISO 128-2:2022",
+      "title": "技术产品文件的图线、指引线与基准线",
+      "status": "题录参考",
+      "official": "https://www.iso.org/standard/83355.html"
+    },
+    {
+      "code": "ISO 129-1:2018",
+      "title": "尺寸及公差的表达原则，另核修正件",
+      "status": "题录参考",
+      "official": "https://www.iso.org/standard/64007.html"
+    }
+  ]
+}

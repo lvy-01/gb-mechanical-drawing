@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic subset of the KiCad XML netlist format. See electrical.json. -->
+<export version="E">
+  <components>
+    <comp ref="-X1"><libsource lib="example" part="terminal3"/></comp>
+    <comp ref="-X2"><libsource lib="example" part="terminal2"/></comp>
+    <comp ref="-K1"><libsource lib="example" part="relay"/></comp>
+  </components>
+  <libparts>
+    <libpart lib="example" part="terminal3"><pins><pin num="01"/><pin num="02"/><pin num="03"/></pins></libpart>
+    <libpart lib="example" part="terminal2"><pins><pin num="01"/><pin num="02"/></pins></libpart>
+    <libpart lib="example" part="relay"><pins><pin num="A1"/><pin num="A2"/><pin num="13"/><pin num="14"/></pins></libpart>
+  </libparts>
+  <nets>
+    <net code="1" name="CTRL_SUPPLY"><node ref="-X1" pin="01"/><node ref="-K1" pin="A1"/></net>
+    <net code="2" name="CTRL_RETURN"><node ref="-X1" pin="02"/><node ref="-K1" pin="A2"/></net>
+    <net code="3" name="SIGNAL_IN"><node ref="-X1" pin="03"/><node ref="-K1" pin="13"/></net>
+    <net code="4" name="SIGNAL_OUT"><node ref="-K1" pin="14"/><node ref="-X2" pin="01"/></net>
+  </nets>
+</export>

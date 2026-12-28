@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "system": "JP/JIS",
+  "name": "日本产业标准",
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "code": "JIS B 0001:2019",
+      "title": "机械制图",
+      "status": "题录参考",
+      "official": "https://webdesk.jsa.or.jp/books/W11M0090/?bunsyo_id=JIS+B+0001%3A2019"
+    }
+  ]
+}
